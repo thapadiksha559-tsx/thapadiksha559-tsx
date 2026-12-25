@@ -18,6 +18,7 @@
 
 - Build my programming knowledge.
 - Work on practical coding projects.
+- Become a confident software developer.
 
 Thank you for visiting my profile!&#x20;
 
