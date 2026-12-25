@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Diksha
 
-<!--
-**thapadiksha559-tsx/thapadiksha559-tsx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
 
-Here are some ideas to get you started:
+- &#x20;I am a Computing student at The British College.
+- &#x20;I am currently learning programming and software development.
+- &#x20;Learning Python and exploring different areas of computing.
+- &#x20;Interested in improving my coding and problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills I'm Learning
+
+- Python
+- Git and GitHub
+- HTML and CSS
+- Linux and Bash
+
+### My Goals
+
+- Build my programming knowledge.
+- Work on practical coding projects.
+- Become a confident software developer.
+
+Thank you for visiting my profile!&#x20;
+
